@@ -1,0 +1,84 @@
+```
+{
+  "files": [
+    {
+      "name": "mods",
+      "path": "",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods",
+      "type": "FOLDER"
+    },
+    {
+      "name": "Aquaculture-1.20.1-2.5.7 (2).jar",
+      "path": "mods/",
+      "size": 601839,
+      "sha1": "308a0e92401e29bdb9cae24532a3b07a1bf6e757",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Aquaculture-1.20.1-2.5.7 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "balm-forge-1.20.1-7.3.44 (2).jar",
+      "path": "mods/",
+      "size": 561741,
+      "sha1": "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/balm-forge-1.20.1-7.3.44 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "cookingforblockheads-forge-1.20.1-16.0.17 (2).jar",
+      "path": "mods/",
+      "size": 842405,
+      "sha1": "5f218f5fff413936e54dcb4a48d892be9c5b3615",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/cookingforblockheads-forge-1.20.1-16.0.17 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "FarmersDelight-1.20.1-1.3.4 (2).jar",
+      "path": "mods/",
+      "size": 3311051,
+      "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/FarmersDelight-1.20.1-1.3.4 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "handcrafted-forge-1.20.1-3.0.6 (2).jar",
+      "path": "mods/",
+      "size": 7111059,
+      "sha1": "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/handcrafted-forge-1.20.1-3.0.6 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "mcw-furniture-3.4.1-mc1.20.1forge (2).jar",
+      "path": "mods/",
+      "size": 2174615,
+      "sha1": "c05189646bbde5c0d4486b93de0d707115f8445c",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/mcw-furniture-3.4.1-mc1.20.1forge (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "resourcefullib-forge-1.20.1-2.1.29 (2).jar",
+      "path": "mods/",
+      "size": 432753,
+      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/resourcefullib-forge-1.20.1-2.1.29 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "voicechat-forge-1.20.1-2.6.22 (2).jar",
+      "path": "mods/",
+      "size": 4923439,
+      "sha1": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/voicechat-forge-1.20.1-2.6.22 (2).jar",
+      "type": "MOD"
+    },
+    {
+      "name": "xaerominimap-forge-1.20.1-26.6.0 (2).jar",
+      "path": "mods/",
+      "size": 2196194,
+      "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/xaerominimap-forge-1.20.1-26.6.0 (2).jar",
+      "type": "MOD"
+    }
+  ]
+}
+```
