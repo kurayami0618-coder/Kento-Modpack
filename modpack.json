@@ -79,4 +79,11 @@
       "type": "MOD"
     }
   ]
-}
+},    {
+      "name": "jei-1.20.1-forge-15.56.0.205.jar",
+      "path": "mods/",
+      "size": 1778129,
+      "sha1": "7F64B7F8FDE7F001EF054DABE3618A8780BA2650",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/jei-1.20.1-forge-15.56.0.205.jar",
+      "type": "MOD"
+    }
