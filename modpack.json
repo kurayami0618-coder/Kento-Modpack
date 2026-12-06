@@ -77,10 +77,8 @@
       "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/xaerominimap-forge-1.20.1-26.6.0 (2).jar",
       "type": "MOD"
-    }
-  ]
-},    
-{
+    },
+    {
       "name": "jei-1.20.1-forge-15.56.0.205.jar",
       "path": "mods/",
       "size": 1778129,
@@ -88,3 +86,5 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/jei-1.20.1-forge-15.56.0.205.jar",
       "type": "MOD"
     }
+  ]
+}
