@@ -78,12 +78,44 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/xaerominimap-forge-1.20.1-26.6.0 (2).jar",
       "type": "MOD"
     },
-    {
+       {
       "name": "jei-1.20.1-forge-15.56.0.205.jar",
       "path": "mods/",
       "size": 1778129,
       "sha1": "7F64B7F8FDE7F001EF054DABE3618A8780BA2650",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/jei-1.20.1-forge-15.56.0.205.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "cameracraft-2.0-forge-1.20.1.jar",
+      "path": "mods/",
+      "size": 4493555,
+      "sha1": "4586fb41b2f6ca401bbc8042a81d62c4942b31f8",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/cameracraft-2.0-forge-1.20.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "curios-forge-5.12.1+1.20.1.jar",
+      "path": "mods/",
+      "size": 395966,
+      "sha1": "aae5dcf04a670133953839360ad236f0890c0be6",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/curios-forge-5.12.1%2B1.20.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "tctcore-2.3-forge-1.20.1.jar",
+      "path": "mods/",
+      "size": 8745411,
+      "sha1": "ad9915013fed7adc90178e2702ee7f99e7d9d209",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/tctcore-2.3-forge-1.20.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "travelersbackpack-forge-1.20.1-9.1.59.jar",
+      "path": "mods/",
+      "size": 1484749,
+      "sha1": "2db8e2cb064fe9865a461e37e8d011d802bd9cb8",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/travelersbackpack-forge-1.20.1-9.1.59.jar",
       "type": "MOD"
     }
   ]
