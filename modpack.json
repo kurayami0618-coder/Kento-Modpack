@@ -109,6 +109,14 @@
       "sha1": "61B7D774011F0CEECB17B52DDA8CEA3F1BD9343B",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Camerapture-1.10.8+mc1.20.1-forge.jar",
       "type": "MOD"
+    },
+    {
+      "name": "travelersbackpack-forge-1.20.1-9.1.59.jar",
+      "path": "mods/",
+      "size": 1484749,
+      "sha1": "2DB8E2CB064FE9865A461E37E8D011D802BD9CB8",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/travelersbackpack-forge-1.20.1-9.1.59.jar",
+      "type": "MOD"
     }
   ]
 }
