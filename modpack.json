@@ -102,6 +102,7 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/tctcore-2.3-forge-1.20.1.jar",
       "type": "MOD"
     },
+    
     {
       "name": "travelersbackpack-forge-1.20.1-9.1.59.jar",
       "path": "mods/",
@@ -109,6 +110,15 @@
       "sha1": "2db8e2cb064fe9865a461e37e8d011d802bd9cb8",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/travelersbackpack-forge-1.20.1-9.1.59.jar",
       "type": "MOD"
+    },
+    {
+      "name": "CCTVCraft-1.20.1-Forge-5.0.0.jar",
+      "path": "mods/",
+      "size": 1326624,
+      "sha1": "20d267ffa151bcb07c11443d6406762962b346fd",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/CCTVCraft-1.20.1-Forge-5.0.0.jar",
+      "type": "MOD"
     }
   ]
 }
+
