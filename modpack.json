@@ -87,14 +87,6 @@
       "type": "MOD"
     },
     {
-      "name": "cameracraft-2.0-forge-1.20.1.jar",
-      "path": "mods/",
-      "size": 4493555,
-      "sha1": "4586fb41b2f6ca401bbc8042a81d62c4942b31f8",
-      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/cameracraft-2.0-forge-1.20.1.jar",
-      "type": "MOD"
-    },
-    {
       "name": "curios-forge-5.12.1+1.20.1.jar",
       "path": "mods/",
       "size": 395966,
