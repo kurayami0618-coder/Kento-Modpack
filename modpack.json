@@ -118,12 +118,37 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/travelersbackpack-forge-1.20.1-9.1.59.jar",
       "type": "MOD"
     },
+    
     {
       "name": "MOAdecor ELECTRONICS 1.20.1.A.jar",
       "path": "mods/",
       "size": 1140709,
       "sha1": "3872fef55f75009bc029dbb1826dc10d10cd21cf",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/MOAdecor%20ELECTRONICS%201.20.1.A.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "mythicmounts-20.1-7.4-forge.jar",
+      "path": "mods/",
+      "size": 4335454,
+      "sha1": "119a89886a2d46ff91fee010efa33c6673d39701",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/mythicmounts-20.1-7.4-forge.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "geckolib-forge-1.20.1-4.8.6.jar",
+      "path": "mods/",
+      "size": 1045192,
+      "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "Patchouli-1.20.1-85-FORGE.jar",
+      "path": "mods/",
+      "size": 642732,
+      "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Patchouli-1.20.1-85-FORGE.jar",
       "type": "MOD"
     }
   ]
