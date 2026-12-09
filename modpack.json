@@ -150,21 +150,21 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Patchouli-1.20.1-85-FORGE.jar",
       "type": "MOD"
     },
-    {
-      "name": "DragNs_Livestock_Overhaul-1.20.1-2.0.jar",
-      "path": "mods/",
-      "size": 2436991,
-      "sha1": "76bb5a30ce77ac906f1506f28be220ad6391195c",
-      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/DragNs_Livestock_Overhaul-1.20.1-2.0.jar",
-      "type": "MOD"
-    },
-    {
-      "name": "DragNs_Pet_Overhaul-1.20.1-2.1.jar",
-      "path": "mods/",
-      "size": 1148110,
-      "sha1": "423b9c69ca3ce0c17fc0a039c6661a3e6ae6605f",
-      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/DragNs_Pet_Overhaul-1.20.1-2.1.jar",
-      "type": "MOD"
-    }
+{
+  "name": "DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
+  "path": "mods/",
+  "size": 8036687,
+  "sha1": "0798fed9b7373f610a94a6abc9e65fb324beae48",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
+  "type": "MOD"
+},
+{
+  "name": "DragNs_Pet_Overhaul-1.20.1-2.1.jar",
+  "path": "mods/",
+  "size": 1148110,
+  "sha1": "423b9c69ca3ce0c17fc0a039c6661a3e6ae6605f",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/DragNs_Pet_Overhaul-1.20.1-2.1.jar",
+  "type": "MOD"
+}
   ]
 }
