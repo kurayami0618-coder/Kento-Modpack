@@ -142,12 +142,28 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/geckolib-forge-1.20.1-4.8.6.jar",
       "type": "MOD"
     },
-    {
+ {
       "name": "Patchouli-1.20.1-85-FORGE.jar",
       "path": "mods/",
       "size": 642732,
       "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Patchouli-1.20.1-85-FORGE.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "DragNs_Livestock_Overhaul-1.20.1-2.0.jar",
+      "path": "mods/",
+      "size": 2436991,
+      "sha1": "76bb5a30ce77ac906f1506f28be220ad6391195c",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/DragNs_Livestock_Overhaul-1.20.1-2.0.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "DragNs_Pet_Overhaul-1.20.1-2.1.jar",
+      "path": "mods/",
+      "size": 1148110,
+      "sha1": "423b9c69ca3ce0c17fc0a039c6661a3e6ae6605f",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/DragNs_Pet_Overhaul-1.20.1-2.1.jar",
       "type": "MOD"
     }
   ]
