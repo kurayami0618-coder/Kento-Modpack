@@ -117,7 +117,14 @@
       "sha1": "2DB8E2CB064FE9865A461E37E8D011D802BD9CB8",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/travelersbackpack-forge-1.20.1-9.1.59.jar",
       "type": "MOD"
+    },
+    {
+      "name": "MOAdecor ELECTRONICS 1.20.1.A.jar",
+      "path": "mods/",
+      "size": 1140709,
+      "sha1": "3872fef55f75009bc029dbb1826dc10d10cd21cf",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/MOAdecor%20ELECTRONICS%201.20.1.A.jar",
+      "type": "MOD"
     }
   ]
 }
-
