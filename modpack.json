@@ -151,14 +151,6 @@
       "type": "MOD"
     },
     {
-      "name": "MEconomy-1.0.5-HOTFIX-Forge-1.20.1.jar",
-      "path": "mods/",
-      "size": 1982881,
-      "sha1": "042442A255F017F43406B8E4AB30202D73649F9F",
-      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/MEconomy-1.0.5-HOTFIX-Forge-1.20.1.jar",
-      "type": "MOD"
-    },
-    {
       "name": "racconmoney-1.0.4.jar",
       "path": "mods/",
       "size": 3731137,
