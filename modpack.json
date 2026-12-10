@@ -142,12 +142,20 @@
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/geckolib-forge-1.20.1-4.8.6.jar",
       "type": "MOD"
     },
- {
+    {
       "name": "Patchouli-1.20.1-85-FORGE.jar",
       "path": "mods/",
       "size": 642732,
       "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
       "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Patchouli-1.20.1-85-FORGE.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "MEconomy-1.0.5-HOTFIX-Forge-1.20.1.jar",
+      "path": "mods/",
+      "size": 1982881,
+      "sha1": "042442A255F017F43406B8E4AB30202D73649F9F",
+      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/MEconomy-1.0.5-HOTFIX-Forge-1.20.1.jar",
       "type": "MOD"
     }
   ]
