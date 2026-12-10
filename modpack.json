@@ -151,11 +151,11 @@
       "type": "MOD"
     },
     {
-       "name": "advanced_money_system-1.1.1-forge-1.20.1.jar",
+     "name": "vending_machine-1.0.0.jar",
   "path": "mods/",
-  "size": 153097,
-  "sha1": "0f8c25218d777614faabf5afdf2d9cb5deedda79",
-  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/advanced_money_system-1.1.1-forge-1.20.1.jar",
+  "size": 175104,
+  "sha1": "0bce5e2bc78f4f79d17de444d240df96f2bf99cd",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/vending_machine-1.0.0.jar",
   "type": "MOD"
     }
   ]
