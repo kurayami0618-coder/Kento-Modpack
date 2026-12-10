@@ -151,12 +151,12 @@
       "type": "MOD"
     },
     {
-      "name": "racconmoney-1.0.4.jar",
-      "path": "mods/",
-      "size": 3731137,
-      "sha1": "408C6D9E35444563F68345686CCEE6F99F065277",
-      "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/racconmoney-1.0.4.jar",
-      "type": "MOD"
+       "name": "commerce-1.6.30.jar",
+  "path": "mods/",
+  "size": 6006298,
+  "sha1": "443AD082CA35401F9A5B066E771DD3A8B3DFCC74",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/commerce-1.6.30.jar",
+  "type": "MOD"
     }
   ]
 }
