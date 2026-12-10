@@ -151,11 +151,11 @@
       "type": "MOD"
     },
     {
-       "name": "commerce-1.6.30.jar",
+       "name": "advanced_money_system-1.1.1-forge-1.20.1.jar",
   "path": "mods/",
-  "size": 6006298,
-  "sha1": "443AD082CA35401F9A5B066E771DD3A8B3DFCC74",
-  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/commerce-1.6.30.jar",
+  "size": 153097,
+  "sha1": "0f8c25218d777614faabf5afdf2d9cb5deedda79",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/advanced_money_system-1.1.1-forge-1.20.1.jar",
   "type": "MOD"
     }
   ]
