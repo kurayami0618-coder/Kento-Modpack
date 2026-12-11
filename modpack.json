@@ -180,7 +180,9 @@
   "size": 47428,
   "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
   "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/appleskin-forge-mc1.20.1-2.5.1.jar",
-  "type": "MOD"{
+  "type": "MOD"
+},
+{
   "name": "MOAdecor-BATH-1.20.1.jar",
   "path": "mods/",
   "size": 1196202,
