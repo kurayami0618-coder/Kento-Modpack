@@ -181,6 +181,22 @@
   "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
   "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/appleskin-forge-mc1.20.1-2.5.1.jar",
   "type": "MOD"
+},
+{
+  "name": "framework-forge-1.20.1-0.8.0.jar",
+  "path": "mods/",
+  "size": 383868,
+  "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/framework-forge-1.20.1-0.8.0.jar",
+  "type": "MOD"
+},
+{
+  "name": "refurbished_furniture-forge-1.20.1-1.0.9.jar",
+  "path": "mods/",
+  "size": 6687692,
+  "sha1": "6571965d70cb59e36da8f096683d88ece280a5c8",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/refurbished_furniture-forge-1.20.1-1.0.9.jar",
+  "type": "MOD"
 }
-  ]
+]
 }
