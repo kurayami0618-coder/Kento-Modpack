@@ -157,6 +157,30 @@
   "sha1": "0bce5e2bc78f4f79d17de444d240df96f2bf99cd",
   "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/vending_machine-1.0.0.jar",
   "type": "MOD"
-    }
+    },
+{
+  "name": "Croptopia-1.20.1-FORGE-4.0.1.jar",
+  "path": "mods/",
+  "size": 2155802,
+  "sha1": "ddec955cea11a6d65b8bdc50951d11e0896353d6",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/Croptopia-1.20.1-FORGE-4.0.1.jar",
+  "type": "MOD"
+},
+{
+  "name": "EpheroLib-1.20.1-FORGE-1.2.0.jar",
+  "path": "mods/",
+  "size": 756864,
+  "sha1": "1eca21b906d38321bf60919dd3b12d160e5e6935",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/EpheroLib-1.20.1-FORGE-1.2.0.jar",
+  "type": "MOD"
+},
+{
+  "name": "appleskin-forge-mc1.20.1-2.5.1.jar",
+  "path": "mods/",
+  "size": 47428,
+  "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+  "type": "MOD"
+}
   ]
 }
