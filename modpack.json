@@ -197,6 +197,14 @@
   "sha1": "b4a817677995ab4d7aefe46e6387345d695dce85",
   "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/armor_visibility-forge-9.0.1+1.20.1.jar",
   "type": "MOD"
+},
+    {
+  "name": "ash_api-forge-3.0.2+1.20.1.jar",
+  "path": "mods/",
+  "size": 39020,
+  "sha1": "83d898e31472b099301710e7b677556cc94eca7b",
+  "url": "https://raw.githubusercontent.com/kurayami0618-coder/Kento-Modpack/main/mods/ash_api-forge-3.0.2+1.20.1.jar",
+  "type": "MOD"
 }
 ]
 }
